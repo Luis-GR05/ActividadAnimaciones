@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LGR WebWorks - Soluciones Digitales</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="header" id="cabecera-principal">
+        <div class="contenedor header-flex">
+            <div class="logo">LGR WEBWORKS</div>
+            <nav class="navegacion">
+                <a href="#servicios">Servicios</a>
+                <a href="#proyectos">Proyectos</a>
+                <a href="#contacto" class="btn btn-nav btn-contacto-movil">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <hero class="hero">
+        <img src="img/fondo.avif" alt="Fondo Tecnológico" class="hero-fondo-img">
+        <div class="hero-superposicion"></div>
+
+        <div class="contenedor hero-contenido">
+            <h1 class="hero-titulo">
+                <span class="bloque-texto">TRANSFORMAMOS</span><br>
+                <span class="bloque-texto texto-destacado">TU IDEA EN WEB</span>
+            </h1>
+            <p class="hero-subtitulo">Desarrollo web profesional, rápido y a medida para tu empresa.</p>
+            <div class="hero-botones">
+                <a href="#servicios" class="btn btn-primario btn-infinito">EMPEZAR AHORA</a>
+            </div>
+        </div>
+
+        <div class="separador-svg">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path id="linea-ola" d="M0,50 Q600,150 1200,50" stroke="#3b82f6" stroke-width="5" fill="none" />
+            </svg>
+        </div>
+    </hero>
+
+    <section id="servicios" class="seccion-padding">
+        <div class="contenedor">
+            <h2 class="titulo-seccion anim-titulo">NUESTROS SERVICIOS</h2>
+            <div class="grid-servicios">
+                <div class="tarjeta-servicio">
+                    <div class="icono"><img src="img/desarrolloWeb.avif" alt="Desarrollo Web"></div>
+                    <h3>Desarrollo Web</h3>
+                    <p>Páginas modernas y rápidas adaptadas a todos los dispositivos.</p>
+                </div>
+                <div class="tarjeta-servicio">
+                    <div class="icono"><img src="img/diseno.avif" alt="Diseño UI/UX"></div>
+                    <h3>Diseño UI/UX</h3>
+                    <p>Diseños atractivos que facilitan el uso a tus clientes.</p>
+                </div>
+                <div class="tarjeta-servicio">
+                    <div class="icono"><img src="img/comercio.avif" alt="E-Commerce"></div>
+                    <h3>E-Commerce</h3>
+                    <p>Tiendas online seguras para vender tus productos 24/7.</p>
+                </div>
+                <div class="tarjeta-servicio">
+                    <div class="icono"><img src="img/SEO.avif" alt="SEO"></div>
+                    <h3>SEO</h3>
+                    <p>Optimizamos tu web para que aparezca en Google.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contenedor-pin">
+        <div class="seccion-fija">
+            <img src="img/cpu.avif"
+                alt="Fondo Espacio" class="fondo-fijo">
+
+            <div class="contenido-fijo">
+                <div class="contenedor">
+                    <h2 class="texto-pin">INNOVACIÓN Y <br><span class="texto-gradiente">ESTRATEGIA</span></h2>
+                    <p class="subtexto-pin">Sigue bajando para ver nuestros proyectos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="proyectos" class="seccion-padding">
+        <div class="contenedor">
+            <h2 class="titulo-seccion anim-titulo">PROYECTOS RECIENTES</h2>
+            <div class="grid-proyectos">
+                <div class="tarjeta-proyecto">
+                    <div class="imagen-wrapper">
+                        <img src="img/consulta.avif" alt="Tienda de Ropa" class="img-proyecto">
+                    </div>
+                    <div class="contenido-tarjeta">
+                        <h3>Tienda de Ropa</h3>
+                        <p>E-commerce completo.</p>
+                    </div>
+                </div>
+                <div class="tarjeta-proyecto">
+                    <div class="imagen-wrapper">
+                        <img src="img/finanzas.avif" alt="App Finanzas" class="img-proyecto">
+                    </div>
+                    <div class="contenido-tarjeta">
+                        <h3>App Finanzas</h3>
+                        <p>Panel de gestión.</p>
+                    </div>
+                </div>
+                <div class="tarjeta-proyecto">
+                    <div class="imagen-wrapper">
+                        <img src="img/web.avif" alt="Web Restaurante" class="img-proyecto">
+                    </div>
+                    <div class="contenido-tarjeta">
+                        <h3>Restaurante</h3>
+                        <p>Web corporativa y reservas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="seccion-padding">
+        <div class="contenedor" style="text-align: center;">
+            <h2 class="titulo-seccion anim-titulo">CONTÁCTANOS</h2>
+            <p>¿Listo para empezar tu proyecto? Escríbenos.</p>
+            <a class="btn btn-primario">ENVIAR CORREO</a>
+        </div>
+    </section>
+
+    <footer class="pie-pagina">
+        <div class="contenedor">
+            <div class="marca-pie">LGR WEBWORKS</div>
+            <p>&copy; 2025. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
